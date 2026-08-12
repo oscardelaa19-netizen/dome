@@ -70,12 +70,13 @@ function getURLParam(name) {
 function showDedicationText() { //seguidores
   let text = getURLParam('text');
   if (!text) {
-    text = `Lo que siento por Domenica:\n\nDesde el primer día que te vi, me enamoré perdidamente de ti. Tu sonrisa, tus labios, tus ojos, tu forma de ser... Aunque al principio me rechazabas 
-    espero lo que fuera para un oportunidad, se que te traicione pero a pesar de todo nos dimos otras oportunidad, y contigo estoy aprendiendo a querer y amar a un chica de verdad 
-    se que puedo parecer desinteresado o que no me importas, pero creeme estoy feliz contigo y solo quiero pasar contigo, son estas y muchas palabras para decirte lo que siento por ti. Se que es muy
-    temprano para decir esto pero.... 
-  
-Te quiero y te amo mucho mi niña.`;  } else {
+    text = `Mi amor, quiero agradecerte por otro año juntos y por todo lo que has hecho por mí durante todo este tiempo: apoyarme, amarme, quererme, ayudarme, entre muchas otras cosas.
+Eres la mujer que siempre deseé tener en mi vida. Gracias por estar otro año conmigo. Ya han pasado 730 días desde que comenzamos nuestra historia, y ahora espero que pasen millones de días más, porque siempre estaré para ti y tú para mí
+Me van a faltar palabras para agradecerte por todo este tiempo, pero quiero decirte lo más importante:
+GRACIAS POR SER EL AMOR DE MI VIDA Y POR ELEGIRME COMO EL TUYO. TE AMO MÁS QUE INFINITAMENTE, HASTA EL INFINITO Y MÁS ALLÁ.
+¡FELICES 2 AÑOS, MI AMOR! ❤️
+¡FELICES 730 DÍAS, MI AMOR! Y que cada vez sigamos sumando muchos más.
+Te amo, mi princesita hermosa. <3`;  } else {
     text = decodeURIComponent(text).replace(/\\n/g, '\n');
   }
   const container = document.getElementById('dedication-text');
@@ -151,8 +152,8 @@ function showCountdown() {
   const container = document.getElementById('countdown');
   let startParam = getURLParam('start');
   let eventParam = getURLParam('event');
-  let startDate = startParam ? new Date(startParam + 'T00:00:00') : new Date('2023-10-02T00:00:00'); 
-  let eventDate = eventParam ? new Date(eventParam + 'T00:00:00') : new Date('2026-12-04T00:00:00');
+  let startDate = startParam ? new Date(startParam + 'T00:00:00') : new Date('2024-08-12T00:00:00'); 
+  let eventDate = eventParam ? new Date(eventParam + 'T00:00:00') : new Date('2027-08-12T00:00:00');
 
   function update() {
     const now = new Date();
@@ -165,8 +166,8 @@ function showCountdown() {
     let eventSeconds = Math.max(0, Math.floor((eventDiff / 1000) % 60));
 
     container.innerHTML =
-      `Días conociendonos: <b>${days}</b> días<br>` +
-      `Nuestro primer aniversario: <b>${eventDays}d ${eventHours}h ${eventMinutes}m ${eventSeconds}s</b>`;
+      `Llevamos juntos: <b>${days}</b> días<br>` +
+      `Nuestro proximo aniversario: <b>${eventDays}d ${eventHours}h ${eventMinutes}m ${eventSeconds}s</b>`;
     container.classList.add('visible');
   }
   update();
